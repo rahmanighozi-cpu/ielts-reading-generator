@@ -1,0 +1,7 @@
+# Python 3.9+ (3.10+ recommended)
+reportlab>=4.0        # build_pdf.py
+svglib>=1.5           # optional: renders SVG diagram tasks in the PDF (a placeholder box is drawn without it)
+pdfplumber>=0.10      # optional: only for profile_text.py --pdf
+# System tools (not pip): poppler-utils (pdftotext, pdftoppm) for analyze_books.py and PDF page checks;
+# Node.js 16+ for scripts/logic_test.js (no npm packages needed); fonts Caladea + Carlito (DejaVu is the fallback).
+# scripts/smoke_test_html.js additionally needs: npm install jsdom   (optional, needs network)

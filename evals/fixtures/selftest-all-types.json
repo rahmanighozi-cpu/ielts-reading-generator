@@ -1,0 +1,842 @@
+{
+ "meta": {
+  "title": "SELF-TEST FIXTURE (synthetic, not a real test)",
+  "test_id": "selftest-001",
+  "target_band": "n/a",
+  "selftest": true,
+  "scope": "full",
+  "time_limit_minutes": 60,
+  "sources": [
+   "Synthetic content written for machinery testing only. Names in Passage 3 are fictional."
+  ]
+ },
+ "passages": [
+  {
+   "id": 1,
+   "title": "The Quiet Return of Tidal Mills",
+   "intro": "You should spend about 20 minutes on Questions 1-13, which are based on Reading Passage 1 below.",
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Tidal mills, which trap seawater at high tide and release it through a wheel as the sea falls, were once common along the coasts of Europe. By the twelfth century they were grinding grain in estuaries from Portugal to Britain. Their great advantage was predictability, since the tides can be forecast years ahead, unlike the wind or the flow of a river."
+    },
+    {
+     "label": "B",
+     "text": "Most of these mills fell silent in the nineteenth century. Steam engines could run without regard to the moon, and railways carried cheap flour from large inland factories. A mill at Woodbridge in Suffolk, however, kept working until 1957, and its survival was due largely to a local family who refused to sell the building."
+    },
+    {
+     "label": "C",
+     "text": "Interest has revived for a different reason. Engineers now see in the old millponds a ready-made design for storing energy. A pond filled at high tide can release water through a modern turbine, producing electricity when the grid needs it most. Because the walls and sluices already exist, the cost of construction is far lower than for a new dam."
+    },
+    {
+     "label": "D",
+     "text": "There are obstacles. Estuaries are fragile habitats, and wading birds depend on the mudflats that a pond would flood. Surveys at one site recorded a fall in feeding birds of roughly a third after the sluice gates were restored. Developers have responded by timing the gates to leave the mud exposed during the hours when birds feed."
+    },
+    {
+     "label": "E",
+     "text": "Whether the idea will spread remains uncertain. Supporters point to the long working life of the structures, some of which are more than five hundred years old. Critics note that a typical mill pond could power only a few hundred homes, which means that dozens would be needed to make a meaningful difference."
+    }
+   ],
+   "question_groups": [
+    {
+     "id": "p1g1",
+     "type": "tfng",
+     "range": [
+      1,
+      5
+     ],
+     "instruction": "Do the following statements agree with the information given in Reading Passage 1?\nIn boxes 1-5 on your answer sheet, write\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this",
+     "items": [
+      {
+       "n": 1,
+       "text": "Tidal mills were already operating in Britain in the twelfth century."
+      },
+      {
+       "n": 2,
+       "text": "Railways made flour from inland factories more expensive than flour from tidal mills."
+      },
+      {
+       "n": 3,
+       "text": "The family that owned the Woodbridge mill received financial help from the government."
+      },
+      {
+       "n": 4,
+       "text": "Restoring an old millpond costs less than building a new dam."
+      },
+      {
+       "n": 5,
+       "text": "Bird numbers at the surveyed site stayed the same after the sluice gates were restored."
+      }
+     ],
+     "key": {
+      "1": {
+       "answer": "TRUE",
+       "paragraph": "A",
+       "quote": "By the twelfth century they were grinding grain in estuaries from Portugal to Britain",
+       "explanation": "Britain is named among the places where mills were grinding grain by the twelfth century, so the statement agrees with the text."
+      },
+      "2": {
+       "answer": "FALSE",
+       "paragraph": "B",
+       "quote": "railways carried cheap flour from large inland factories",
+       "explanation": "The text says the inland flour was cheap, which is the opposite of the claim that it was more expensive than tidal-mill flour."
+      },
+      "3": {
+       "answer": "NOT GIVEN",
+       "quote": null,
+       "nearest": "a local family who refused to sell the building",
+       "explanation": "The text says a local family refused to sell the mill but never mentions any government money, so the claim cannot be confirmed or denied."
+      },
+      "4": {
+       "answer": "TRUE",
+       "paragraph": "C",
+       "quote": "the cost of construction is far lower than for a new dam",
+       "explanation": "Existing walls and sluices make construction far cheaper than a new dam, which restates the claim about restoring a pond."
+      },
+      "5": {
+       "answer": "FALSE",
+       "paragraph": "D",
+       "quote": "recorded a fall in feeding birds of roughly a third",
+       "explanation": "A fall of roughly a third means numbers did not stay the same, so the statement contradicts the surveys described."
+      }
+     }
+    },
+    {
+     "id": "p1g2",
+     "type": "completion",
+     "format": "notes",
+     "range": [
+      6,
+      9
+     ],
+     "instruction": "Complete the notes below.\nChoose NO MORE THAN TWO WORDS from the passage for each answer.\nWrite your answers in boxes 6-9 on your answer sheet.",
+     "title": "Tidal mills",
+     "word_limit": {
+      "n": 2,
+      "number_allowed": false
+     },
+     "lines": [
+      {
+       "h": "Past"
+      },
+      "Tides can be {{6}} years in advance, unlike wind or river flow",
+      "Steam engines were not affected by the position of the {{7}}",
+      {
+       "h": "Present"
+      },
+      "Millponds can be used to store {{8}} for the grid",
+      "Ponds may flood the {{9}} on which wading birds feed"
+     ],
+     "key": {
+      "6": {
+       "answer": "forecast",
+       "paragraph": "A",
+       "quote": "the tides can be forecast years ahead",
+       "explanation": "The text says tides can be forecast years ahead, which gives the missing verb form in the note."
+      },
+      "7": {
+       "answer": "moon",
+       "paragraph": "B",
+       "quote": "could run without regard to the moon",
+       "explanation": "Engines ran without regard to the moon, meaning the moon's position did not affect them, as the note states."
+      },
+      "8": {
+       "answer": "energy",
+       "paragraph": "C",
+       "quote": "a ready-made design for storing energy",
+       "explanation": "The old millponds are described as a design for storing energy, which completes the note about the grid."
+      },
+      "9": {
+       "answer": "mudflats",
+       "paragraph": "D",
+       "quote": "wading birds depend on the mudflats that a pond would flood",
+       "explanation": "Birds depend on mudflats that a pond would flood, so mudflats fills the gap about where birds feed."
+      }
+     }
+    },
+    {
+     "id": "p1g3",
+     "type": "matching",
+     "subtype": "info",
+     "range": [
+      10,
+      13
+     ],
+     "reuse": true,
+     "instruction": "Reading Passage 1 has five paragraphs, A-E.\nWhich paragraph contains the following information?\nWrite the correct letter, A-E, in boxes 10-13 on your answer sheet.\nYou may use any letter more than once.",
+     "options": [
+      {
+       "l": "A",
+       "t": "Paragraph A"
+      },
+      {
+       "l": "B",
+       "t": "Paragraph B"
+      },
+      {
+       "l": "C",
+       "t": "Paragraph C"
+      },
+      {
+       "l": "D",
+       "t": "Paragraph D"
+      },
+      {
+       "l": "E",
+       "t": "Paragraph E"
+      }
+     ],
+     "items": [
+      {
+       "n": 10,
+       "text": "a reference to the age of some existing structures"
+      },
+      {
+       "n": 11,
+       "text": "an explanation of why tidal mills had a dependable power source"
+      },
+      {
+       "n": 12,
+       "text": "an account of one mill that outlived the general decline"
+      },
+      {
+       "n": 13,
+       "text": "a description of how operators changed their practice to protect wildlife"
+      }
+     ],
+     "key": {
+      "10": {
+       "answer": "E",
+       "paragraph": "E",
+       "quote": "some of which are more than five hundred years old",
+       "explanation": "Paragraph E mentions that some of the structures are more than five hundred years old, which is the age reference."
+      },
+      "11": {
+       "answer": "A",
+       "paragraph": "A",
+       "quote": "Their great advantage was predictability",
+       "explanation": "Paragraph A explains the dependable supply by pointing to the predictability of the tides compared with wind or rivers."
+      },
+      "12": {
+       "answer": "B",
+       "paragraph": "B",
+       "quote": "kept working until 1957",
+       "explanation": "Paragraph B describes the Woodbridge mill that kept working until 1957 while most others closed during the century."
+      },
+      "13": {
+       "answer": "D",
+       "paragraph": "D",
+       "quote": "timing the gates to leave the mud exposed during the hours when birds feed",
+       "explanation": "Paragraph D describes developers changing the timing of the gates so that birds can still feed, which protects wildlife."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Reading the Rings",
+   "intro": "You should spend about 20 minutes on Questions 14-26, which are based on Reading Passage 2 below.",
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Every year a tree adds a layer of wood beneath its bark, and in temperate climates that layer appears as a ring, pale in spring and darker in late summer. The width of each ring reflects the conditions of its year. A narrow ring suggests drought or cold, while a broad one points to ample rain and warmth."
+    },
+    {
+     "label": "B",
+     "text": "The American astronomer A. E. Douglass noticed this pattern in the early 1900s while looking for a link between sunspots and climate. He found that rings from different trees of the same region matched one another, forming a sequence of wide and narrow bands that could be recognised across the whole forest."
+    },
+    {
+     "label": "C",
+     "text": "Matching allows scientists to extend a record backwards. A living tree might supply three hundred years, but a beam from an old house overlaps with its rings, and a timber from a still older ruin overlaps with that. In this way chains of overlapping samples have been built that stretch back more than ten thousand years in parts of Europe."
+    },
+    {
+     "label": "D",
+     "text": "The method has been used to date buildings, ships and paintings made on wooden panels. Investigators have also used ring patterns to show that the wood in some disputed violins came from trees felled after their supposed makers had died."
+    },
+    {
+     "label": "E",
+     "text": "Rings also record events beyond the weather. Scars from fire, bands of unusual cell structure after a volcanic eruption, and even a sudden spike in radioactive carbon have all been found in wood of a known year. These markers give researchers fixed points against which other dating methods can be calibrated."
+    },
+    {
+     "label": "F",
+     "text": "The technique has limits. Trees in the tropics often grow all year and so form no clear rings, and a very old forest may contain no wood old enough to bridge a gap in the record. Some scientists therefore combine ring evidence with other sources, such as lake sediments, before drawing conclusions about past climates."
+    }
+   ],
+   "question_groups": [
+    {
+     "id": "p2g1",
+     "type": "matching",
+     "subtype": "headings",
+     "range": [
+      14,
+      16
+     ],
+     "reuse": false,
+     "instruction": "Reading Passage 2 has six paragraphs, A-F.\nChoose the correct heading for paragraphs B, C and F from the list of headings below.\nWrite the correct number, i-vii, in boxes 14-16 on your answer sheet.",
+     "options_title": "List of Headings",
+     "options": [
+      {
+       "l": "i",
+       "t": "A search for one connection that led to a wider discovery"
+      },
+      {
+       "l": "ii",
+       "t": "How the look of a ring reveals the weather of its year"
+      },
+      {
+       "l": "iii",
+       "t": "Joining samples to reach further into the past"
+      },
+      {
+       "l": "iv",
+       "t": "Restrictions on where and how the method can be used"
+      },
+      {
+       "l": "v",
+       "t": "The decline of interest in tree-ring research"
+      },
+      {
+       "l": "vi",
+       "t": "Proving that an object is not what it claims to be"
+      },
+      {
+       "l": "vii",
+       "t": "Evidence of non-climatic events preserved in wood"
+      }
+     ],
+     "items": [
+      {
+       "n": 14,
+       "text": "Paragraph B"
+      },
+      {
+       "n": 15,
+       "text": "Paragraph C"
+      },
+      {
+       "n": 16,
+       "text": "Paragraph F"
+      }
+     ],
+     "key": {
+      "14": {
+       "answer": "i",
+       "paragraph": "B",
+       "quote": "while looking for a link between sunspots and climate",
+       "explanation": "Douglass was investigating sunspots and climate when he found the ring pattern, so the heading about a search leading to a wider discovery fits."
+      },
+      "15": {
+       "answer": "iii",
+       "paragraph": "C",
+       "quote": "Matching allows scientists to extend a record backwards",
+       "explanation": "Paragraph C explains how overlapping beams and timbers extend the record backwards, which is joining samples to reach into the past."
+      },
+      "16": {
+       "answer": "iv",
+       "paragraph": "F",
+       "quote": "The technique has limits",
+       "explanation": "Paragraph F lists tropical trees and gaps in old forests as limits, matching the heading about restrictions on use."
+      }
+     }
+    },
+    {
+     "id": "p2g2",
+     "type": "mcq_multi",
+     "range": [
+      17,
+      18
+     ],
+     "instruction": "Choose TWO letters, A-E.\nWrite the correct letters in boxes 17 and 18 on your answer sheet.",
+     "block": {
+      "numbers": [
+       17,
+       18
+      ],
+      "choose": 2,
+      "text": "Which TWO of the following uses of tree-ring dating are mentioned in the passage?",
+      "options": [
+       {
+        "l": "A",
+        "t": "finding where a piece of timber was grown"
+       },
+       {
+        "l": "B",
+        "t": "establishing the date of historic buildings"
+       },
+       {
+        "l": "C",
+        "t": "forecasting future droughts"
+       },
+       {
+        "l": "D",
+        "t": "showing that an object is younger than claimed"
+       },
+       {
+        "l": "E",
+        "t": "measuring the age of lake sediments"
+       }
+      ]
+     },
+     "key": {
+      "17": {
+       "answer": "B",
+       "paragraph": "D",
+       "quote": "The method has been used to date buildings, ships and paintings made on wooden panels",
+       "explanation": "Dating buildings is named directly as a use of the method, so the option about historic buildings is correct."
+      },
+      "18": {
+       "answer": "D",
+       "paragraph": "D",
+       "quote": "came from trees felled after their supposed makers had died",
+       "explanation": "Violin wood from trees felled after the makers died shows the instruments are younger than claimed, which matches the option."
+      }
+     }
+    },
+    {
+     "id": "p2g3",
+     "type": "mcq",
+     "range": [
+      19,
+      20
+     ],
+     "instruction": "Choose the correct letter, A, B, C or D.\nWrite the correct letter in boxes 19 and 20 on your answer sheet.",
+     "items": [
+      {
+       "n": 19,
+       "text": "According to the writer, the width of a tree ring mainly depends on",
+       "options": [
+        {
+         "l": "A",
+         "t": "the age of the tree."
+        },
+        {
+         "l": "B",
+         "t": "the weather of the year it formed."
+        },
+        {
+         "l": "C",
+         "t": "the species of the tree."
+        },
+        {
+         "l": "D",
+         "t": "the soil beneath the forest."
+        }
+       ]
+      },
+      {
+       "n": 20,
+       "text": "What does the writer say about trees in the tropics?",
+       "options": [
+        {
+         "l": "A",
+         "t": "They grow too slowly to be studied."
+        },
+        {
+         "l": "B",
+         "t": "They frequently fail to form clear rings."
+        },
+        {
+         "l": "C",
+         "t": "They are generally older than trees elsewhere."
+        },
+        {
+         "l": "D",
+         "t": "They respond less to drought than other trees."
+        }
+       ]
+      }
+     ],
+     "key": {
+      "19": {
+       "answer": "B",
+       "paragraph": "A",
+       "quote": "The width of each ring reflects the conditions of its year",
+       "explanation": "Ring width reflects the conditions of its year, meaning the weather; age, species and soil are never given as causes."
+      },
+      "20": {
+       "answer": "B",
+       "paragraph": "F",
+       "quote": "Trees in the tropics often grow all year and so form no clear rings",
+       "explanation": "Tropical trees often form no clear rings, which the correct option paraphrases as frequently failing to form clear rings."
+      }
+     }
+    },
+    {
+     "id": "p2g4",
+     "type": "completion",
+     "format": "summary",
+     "range": [
+      21,
+      23
+     ],
+     "bank": [
+      {
+       "l": "A",
+       "t": "scars"
+      },
+      {
+       "l": "B",
+       "t": "eruption"
+      },
+      {
+       "l": "C",
+       "t": "radioactive carbon"
+      },
+      {
+       "l": "D",
+       "t": "drought"
+      },
+      {
+       "l": "E",
+       "t": "sediments"
+      },
+      {
+       "l": "F",
+       "t": "panels"
+      },
+      {
+       "l": "G",
+       "t": "ring width"
+      }
+     ],
+     "instruction": "Complete the summary using the list of words, A-G, below.\nWrite the correct letter, A-G, in boxes 21-23 on your answer sheet.",
+     "title": "Rings as a record of events",
+     "lines": [
+      "Wood from a known year can preserve more than weather. It may show {{21}} left by fire, an unusual cell structure following a volcanic {{22}}, or a rise in {{23}}. Such markers act as fixed points for checking other dating methods."
+     ],
+     "key": {
+      "21": {
+       "answer": "A",
+       "paragraph": "E",
+       "quote": "Scars from fire",
+       "explanation": "Scars from fire are listed first among the events recorded in the rings, so scars completes the first gap."
+      },
+      "22": {
+       "answer": "B",
+       "paragraph": "E",
+       "quote": "bands of unusual cell structure after a volcanic eruption",
+       "explanation": "The unusual cell structure is linked to a volcanic eruption in the same sentence, so eruption fits the second gap."
+      },
+      "23": {
+       "answer": "C",
+       "paragraph": "E",
+       "quote": "a sudden spike in radioactive carbon",
+       "explanation": "A sudden spike in radioactive carbon is the third marker named, so radioactive carbon fills the last gap."
+      }
+     }
+    },
+    {
+     "id": "p2g5",
+     "type": "completion",
+     "format": "flowchart",
+     "range": [
+      24,
+      26
+     ],
+     "instruction": "Complete the flow-chart below.\nChoose NO MORE THAN TWO WORDS from the passage for each answer.\nWrite your answers in boxes 24-26 on your answer sheet.",
+     "title": "Building a long chronology",
+     "word_limit": {
+      "n": 2,
+      "number_allowed": true
+     },
+     "steps": [
+      "Rings of a living tree are matched with those of a {{24}} from an old house",
+      "The beam's rings overlap with a timber from a still older {{25}}",
+      "Chains of overlapping samples now cover more than {{26}} years in parts of Europe"
+     ],
+     "key": {
+      "24": {
+       "answer": "beam",
+       "paragraph": "C",
+       "quote": "a beam from an old house overlaps with its rings",
+       "explanation": "The living tree's rings overlap with those of a beam from an old house, so beam completes the first step."
+      },
+      "25": {
+       "answer": "ruin",
+       "paragraph": "C",
+       "quote": "a timber from a still older ruin overlaps with that",
+       "explanation": "A timber from a still older ruin overlaps with the beam, which gives ruin for the second step."
+      },
+      "26": {
+       "answer": "ten thousand",
+       "paragraph": "C",
+       "quote": "more than ten thousand years in parts of Europe",
+       "explanation": "The chains stretch back more than ten thousand years in parts of Europe, which completes the final step."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Do Maps Make Us Forget?",
+   "intro": "You should spend about 20 minutes on Questions 27-40, which are based on Reading Passage 3 below.",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "For most of history, finding one's way meant building a mental map. A traveller learned landmarks, the slope of valleys and the sound of rivers, and combined them into a picture of the whole. Satellite navigation has made that effort largely unnecessary, and a growing body of research asks what we lose when we stop making it."
+    },
+    {
+     "label": null,
+     "text": "In a study of London taxi drivers, the rear part of the hippocampus, a region linked to spatial memory, was found to be larger than in a control group, and the difference grew with years of experience. The finding suggests that the adult brain remains adaptable and that navigation actively shapes it."
+    },
+    {
+     "label": null,
+     "text": "Later work examined the opposite situation. Dr Helen Marsh asked two groups to cross an unfamiliar city, one following spoken directions and the other using a paper map. Afterwards the first group drew less accurate sketch maps. Marsh concluded that people who are told where to turn have no need to notice where they are."
+    },
+    {
+     "label": null,
+     "text": "Not everyone accepts the alarm. Professor Amir Haddad points out that writing was once accused of weakening memory, yet literate societies gained far more than they lost. He suggests that the real question is whether we choose to keep a skill where it matters, rather than whether we hand part of it to a machine."
+    },
+    {
+     "label": null,
+     "text": "A third position comes from the designer Lucia Ferreira, who believes the fault lies with the software rather than the user. Current devices, she says, present a moving dot and hide the surroundings. Her prototype has three parts: a camera that detects landmarks, a screen that displays them, and a prompt that asks the user to confirm each one. Early trials suggest that it preserves some of the benefits of map reading without slowing the journey."
+    },
+    {
+     "label": null,
+     "text": "It is too early to say which view will prove correct. The evidence so far comes mostly from short experiments in which volunteers were observed for hours rather than years, and few studies have followed the same people over a long period. Until such work exists, the debate is likely to remain open."
+    }
+   ],
+   "question_groups": [
+    {
+     "id": "p3g1",
+     "type": "ynng",
+     "range": [
+      27,
+      30
+     ],
+     "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3?\nIn boxes 27-30 on your answer sheet, write\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this",
+     "items": [
+      {
+       "n": 27,
+       "text": "Satellite navigation has removed most of the need to build a mental map."
+      },
+      {
+       "n": 28,
+       "text": "The taxi-driver study proves that the brain stops changing in adulthood."
+      },
+      {
+       "n": 29,
+       "text": "Paper maps should be taught in schools."
+      },
+      {
+       "n": 30,
+       "text": "The evidence on the long-term effects of navigation software is limited."
+      }
+     ],
+     "key": {
+      "27": {
+       "answer": "YES",
+       "paragraph": null,
+       "quote": "Satellite navigation has made that effort largely unnecessary",
+       "explanation": "The writer states in the opening paragraph that satellite navigation has largely removed the need for the effort of mapping."
+      },
+      "28": {
+       "answer": "NO",
+       "paragraph": null,
+       "quote": "the adult brain remains adaptable",
+       "explanation": "The writer says the finding suggests the adult brain stays adaptable, which contradicts the claim that it stops changing."
+      },
+      "29": {
+       "answer": "NOT GIVEN",
+       "quote": null,
+       "nearest": null,
+       "explanation": "The writer never discusses teaching paper maps in schools or recommends any educational policy, so the writer's view is unknown."
+      },
+      "30": {
+       "answer": "YES",
+       "paragraph": null,
+       "quote": "few studies have followed the same people over a long period",
+       "explanation": "The final paragraph says few studies have followed people over a long period, which supports the claim that long-term evidence is limited."
+      }
+     }
+    },
+    {
+     "id": "p3g2",
+     "type": "completion",
+     "format": "table",
+     "range": [
+      31,
+      33
+     ],
+     "instruction": "Complete the table below.\nChoose NO MORE THAN TWO WORDS from the passage for each answer.\nWrite your answers in boxes 31-33 on your answer sheet.",
+     "word_limit": {
+      "n": 2,
+      "number_allowed": false
+     },
+     "table": {
+      "headers": [
+       "Source",
+       "What was examined or proposed",
+       "Result or claim"
+      ],
+      "rows": [
+       [
+        "Taxi driver study",
+        "Size of a brain region",
+        "The hippocampus was {{31}} than in the control group"
+       ],
+       [
+        "Marsh experiment",
+        "Sketch maps drawn after crossing a city",
+        "Spoken directions produced {{32}} sketch maps"
+       ],
+       [
+        "Ferreira prototype",
+        "Software that displays {{33}}",
+        "Benefits of map reading kept without slowing the journey"
+       ]
+      ]
+     },
+     "key": {
+      "31": {
+       "answer": "larger",
+       "paragraph": null,
+       "quote": "was found to be larger than in a control group",
+       "explanation": "The hippocampus was found to be larger than in the control group, so larger completes the comparison."
+      },
+      "32": {
+       "answer": "less accurate",
+       "paragraph": null,
+       "quote": "drew less accurate sketch maps",
+       "explanation": "The group using spoken directions drew less accurate sketch maps, which fills the gap in the table row for Marsh."
+      },
+      "33": {
+       "answer": "landmarks",
+       "paragraph": null,
+       "quote": "a camera that detects landmarks, a screen that displays them",
+       "explanation": "Landmarks are what the screen displays in the prototype, because the camera detects landmarks and the screen displays them."
+      }
+     }
+    },
+    {
+     "id": "p3g3",
+     "type": "matching",
+     "subtype": "features",
+     "range": [
+      34,
+      36
+     ],
+     "reuse": true,
+     "instruction": "Look at the following statements and the list of people below.\nMatch each statement with the correct person, A, B or C.\nWrite the correct letter, A, B or C, in boxes 34-36 on your answer sheet.\nYou may use any letter more than once.",
+     "options_title": "List of People",
+     "options": [
+      {
+       "l": "A",
+       "t": "Helen Marsh"
+      },
+      {
+       "l": "B",
+       "t": "Amir Haddad"
+      },
+      {
+       "l": "C",
+       "t": "Lucia Ferreira"
+      }
+     ],
+     "items": [
+      {
+       "n": 34,
+       "text": "Worries about a new tool have been exaggerated in the past."
+      },
+      {
+       "n": 35,
+       "text": "Receiving instructions removes the reason to observe one's surroundings."
+      },
+      {
+       "n": 36,
+       "text": "The way software is designed is responsible for the problem."
+      }
+     ],
+     "key": {
+      "34": {
+       "answer": "B",
+       "paragraph": null,
+       "quote": "literate societies gained far more than they lost",
+       "explanation": "Haddad notes that fears about writing were overstated because literate societies gained far more than they lost."
+      },
+      "35": {
+       "answer": "A",
+       "paragraph": null,
+       "quote": "people who are told where to turn have no need to notice where they are",
+       "explanation": "Marsh concluded that being told where to turn removes any need to notice the surroundings, matching the statement."
+      },
+      "36": {
+       "answer": "C",
+       "paragraph": null,
+       "quote": "the fault lies with the software rather than the user",
+       "explanation": "Ferreira believes the fault lies with the software and not the user, so the design of software is blamed."
+      }
+     }
+    },
+    {
+     "id": "p3g4",
+     "type": "completion",
+     "format": "short_answer",
+     "range": [
+      37,
+      38
+     ],
+     "instruction": "Answer the questions below.\nChoose NO MORE THAN TWO WORDS from the passage for each answer.\nWrite your answers in boxes 37 and 38 on your answer sheet.",
+     "word_limit": {
+      "n": 2,
+      "number_allowed": false
+     },
+     "lines": [
+      "What kind of studies provide most of the evidence so far? {{37}}",
+      "For how long were volunteers usually observed? {{38}}"
+     ],
+     "key": {
+      "37": {
+       "answer": "short experiments",
+       "paragraph": null,
+       "quote": "The evidence so far comes mostly from short experiments",
+       "explanation": "The final paragraph says most evidence comes from short experiments, which answers the question about the kind of study."
+      },
+      "38": {
+       "answer": "hours",
+       "paragraph": null,
+       "quote": "volunteers were observed for hours rather than years",
+       "explanation": "Volunteers were observed for hours rather than years, so hours answers how long they were usually observed."
+      }
+     }
+    },
+    {
+     "id": "p3g5",
+     "type": "completion",
+     "format": "diagram",
+     "range": [
+      39,
+      40
+     ],
+     "instruction": "Label the diagram below.\nChoose ONE WORD ONLY from the passage for each answer.\nWrite your answers in boxes 39 and 40 on your answer sheet.",
+     "word_limit": {
+      "n": 1,
+      "number_allowed": false
+     },
+     "title": "Ferreira's prototype",
+     "svg": "<svg viewBox=\"0 0 420 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Prototype diagram\"><rect x=\"8\" y=\"25\" width=\"110\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"63\" y=\"50\" text-anchor=\"middle\" font-size=\"14\">(39)</text><rect x=\"155\" y=\"25\" width=\"110\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"210\" y=\"50\" text-anchor=\"middle\" font-size=\"14\">Screen</text><rect x=\"302\" y=\"25\" width=\"110\" height=\"40\" fill=\"none\" stroke=\"currentColor\"/><text x=\"357\" y=\"50\" text-anchor=\"middle\" font-size=\"14\">(40)</text><path d=\"M118 45h37M265 45h37\" stroke=\"currentColor\" fill=\"none\"/></svg>",
+     "diagram_labels": [
+      "Box 39: the part that detects landmarks {{39}}",
+      "Box 40: the part that asks the user to confirm each landmark {{40}}"
+     ],
+     "key": {
+      "39": {
+       "answer": "camera",
+       "paragraph": null,
+       "quote": "a camera that detects landmarks",
+       "explanation": "The prototype's camera is the part that detects landmarks, which labels the first box."
+      },
+      "40": {
+       "answer": "prompt",
+       "paragraph": null,
+       "quote": "a prompt that asks the user to confirm each one",
+       "explanation": "The prompt is what asks the user to confirm each landmark, which labels the last box."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

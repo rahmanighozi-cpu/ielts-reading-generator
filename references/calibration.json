@@ -1,0 +1,44 @@
+{
+ "provenance": "Measured 2026-12-19 with scripts/analyze_books.py from Cambridge IELTS 19, 20 and 21 PDFs supplied by the skill author (34 of 36 passages measurable; Cambridge 20 Test 3 Passages 2-3 excluded). These are NOT the current user's copies: run scripts/analyze_books.py on their books to replace this file. Aggregate numbers only.",
+ "passage_words_warn": {
+  "1": [
+   740,
+   1010
+  ],
+  "2": [
+   760,
+   1040
+  ],
+  "3": [
+   810,
+   1080
+  ]
+ },
+ "n_passages_measured": 34,
+ "passage_words_fail": [
+  600,
+  1200
+ ],
+ "total_words_warn": [
+  2350,
+  3050
+ ],
+ "total_words_fail": [
+  2150,
+  3150
+ ],
+ "mean_sentence": [
+  16,
+  33
+ ],
+ "sd_sentence_min": 6.6,
+ "fk": [
+  9,
+  18
+ ],
+ "long_word_ratio": [
+  0.07,
+  0.24
+ ],
+ "one_word_limit_share": 0.96
+}

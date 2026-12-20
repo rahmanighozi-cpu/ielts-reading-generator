@@ -1,0 +1,391 @@
+{
+ "meta": {
+  "title": "Passage 1 demo: The Machine from the Sea",
+  "test_id": "antikythera-p1-demo",
+  "target_band": "8+",
+  "scope": "single",
+  "time_limit_minutes": 20,
+  "sources": [
+   {
+    "passage": 1,
+    "title": "Decoding an Ancient Computer",
+    "publisher": "Scientific American",
+    "year": 2011,
+    "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/",
+    "tier": "authoritative"
+   },
+   {
+    "passage": 1,
+    "title": "Experts recreate a mechanical Cosmos for the world's first computer",
+    "publisher": "UCL News",
+    "year": 2021,
+    "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+    "tier": "authoritative"
+   },
+   {
+    "passage": 1,
+    "title": "Scientists May Have Discovered How the Ancient Greeks' 'First Computer' Tracked the Cosmos",
+    "publisher": "Smithsonian Magazine",
+    "year": 2021,
+    "url": "https://www.smithsonianmag.com/smart-news/new-research-illuminates-how-antikythera-mechanism-first-computer-may-have-functioned-180977257/",
+    "tier": "authoritative"
+   },
+   {
+    "passage": 1,
+    "title": "Decoding the Antikythera Mechanism, the First Computer",
+    "publisher": "Smithsonian Magazine",
+    "year": 2015,
+    "url": "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-180953979/",
+    "tier": "authoritative"
+   },
+   {
+    "passage": 1,
+    "title": "An Ancient Greek Astronomical Calculation Machine Reveals New Secrets",
+    "publisher": "Scientific American",
+    "year": 2015,
+    "url": "https://scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets",
+    "tier": "authoritative"
+   },
+   {
+    "passage": 1,
+    "title": "The Cosmos in the Antikythera Mechanism (Freeth and Jones)",
+    "publisher": "ISAW Papers 4, New York University",
+    "year": 2012,
+    "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/4/",
+    "tier": "primary"
+   }
+  ],
+  "claims": [
+   {
+    "passage": 1,
+    "text": "Greek sponge divers recovered the lump from a Roman-era shipwreck off Antikythera in 1901, about two thousand years after the ship sank",
+    "source": 1,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The ship carried bronze and marble sculpture and glassware",
+    "source": 5,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The lump broke apart in the National Archaeological Museum in Athens, revealing gearwheels",
+    "source": 4,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The philologist Albert Rehm understood around 1905 that it was an astronomical calculator",
+    "source": 0,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Only about a third of the Mechanism survives, in 82 fragments",
+    "source": 1,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Derek de Solla Price's landmark 1974 study described 27 gears in the main fragment using the first X-rays, by the radiologist Charalambos Karakalos",
+    "source": 0,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Epicyclic gears allow addition and subtraction; no other example of epicyclic gearing is known in Western technology for another 1,500 years",
+    "source": 0,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Earlier X-ray scans were two-dimensional and flattened the gearing, so tooth counts were estimated; studies in 2005 used 3D X-rays and surface imaging",
+    "source": 0,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The fragments are too fragile to travel, so the X-ray machine was brought to the museum in Athens",
+    "source": 0,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The 2005 studies showed the Mechanism predicted eclipses and the variable motion of the Moon; it also predicted the dates of the Olympics",
+    "source": 1,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "2005 X-ray data revealed thousands of hidden text characters, unread for nearly 2,000 years; a 2006 study described a user's guide to the mechanism",
+    "source": 2,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Numbers of 462 years and 442 years on the front cover X-rays match cycles of Venus and Saturn",
+    "source": 1,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The 2021 UCL team, with Professor Tony Freeth as lead author at University College London, used a method described by the philosopher Parmenides and proposed the first model to match all the physical evidence",
+    "source": 1,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Adam Wojcik, a UCL mechanical engineer, doubts the concentric tubes; a space only 25 millimetres deep; a lathe; the team is working to recreate the model with ancient methods",
+    "source": 2,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "Three of the main fragments are on display in Athens",
+    "source": 0,
+    "status": "verified"
+   },
+   {
+    "passage": 1,
+    "text": "The device was similar in size to a mantel clock and housed in a wooden case",
+    "source": 3,
+    "status": "verified"
+   }
+  ]
+ },
+ "passages": [
+  {
+   "id": 1,
+   "title": "The Machine from the Sea",
+   "intro": "You should spend about 20 minutes on Questions 1-13, which are based on Reading Passage 1 below.",
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "In the early 1900s, sponge divers working off the Greek island of Antikythera hauled up the contents of a Roman-era shipwreck that had lain on the seabed for some two thousand years: bronze and marble statues, glassware and, among the debris, a corroded lump of bronze that seemed unworthy of attention. Only when the lump split open, after it had reached the National Archaeological Museum in Athens, did anyone notice the toothed wheels inside. What had come out of the sea was not an ornament but a piece of precision machinery, and nothing like it was known from the ancient world."
+    },
+    {
+     "label": "B",
+     "text": "The first scholar to grasp its purpose was the German philologist Albert Rehm, who concluded around 1905 that it was an astronomical calculator. Understanding then came slowly, in part because the object survives only as 82 fragments, which together represent about a third of the original mechanism. In 1974 Derek de Solla Price published a landmark study describing 27 gears in the main fragment, using the first X-ray images of the device, taken by the Greek radiologist Charalambos Karakalos. Price also suggested that some gears were epicyclic, mounted on other gears so that they turned as they travelled. Such an arrangement allows rates of motion to be added and subtracted as well as multiplied, and it made the device far more sophisticated than historians would have thought possible for its time."
+    },
+    {
+     "label": "C",
+     "text": "A further advance came in 2005, when researchers combined three-dimensional X-ray imaging with detailed surface photography. The earlier scans had been two-dimensional, which flattened the gearing and showed most gears only in part, so the tooth counts of many gears could only be estimated. Because the fragments are too fragile to travel, the scanner had to be brought to the museum in Athens. The work showed that the mechanism predicted eclipses and tracked the uneven movement of the Moon across the sky, and the dates of the Olympic Games were among the other events it was built to predict. The same X-ray data also revealed thousands of text characters hidden inside the fragments, unread for nearly two thousand years, and a study published in 2006 described the inscriptions as amounting to a user's guide to the mechanism."
+    },
+    {
+     "label": "D",
+     "text": "What the gears could not explain was the front of the device, where, according to the inscriptions, the Sun, Moon and planets had been shown. Two numbers visible in X-rays of the front cover, 462 years and 442 years, turned out to match the cycles of Venus and Saturn, the time each planet takes to return to the same position in the night sky. In 2021 a team at University College London, with Tony Freeth as lead author, proposed a model for this display. Starting from the inscriptions and the surviving gears, the researchers used a mathematical method described by the philosopher Parmenides to work out the planetary cycles, and then designed gear arrangements that would calculate those cycles while fitting into the tight spaces available. The team described theirs as the first model to match all of the physical evidence."
+    },
+    {
+     "label": "E",
+     "text": "Not everyone assumes that such a design could have been built. The proposed arrangement of nested hollow tubes would have had to fit within a space only 25 millimetres deep. Adam Wojcik, a mechanical engineer on the UCL team, has said that his confidence in ancient workshops weakens at the concentric tubes at the core of the planetary display, and that the model might falter at the same point. A modern manufacturer would shape such small parts on a lathe, he points out, and ancient makers had no such luxury. The team is therefore working to recreate the model using only methods that were available to the ancient Greeks. A design that works on paper may behave very differently once friction and imperfectly cut teeth are taken into account, which is why physical tests matter."
+    },
+    {
+     "label": "F",
+     "text": "Behind the engineering lie questions that no reconstruction can answer. Was the device a teaching instrument, a luxury for a wealthy patron, or something else entirely? And where did its makers acquire the skill to cut such small, accurate teeth? Gearing of this epicyclic kind is not known to have appeared again in Western technology for another 1,500 years, which makes the mechanism look less like one step in a steady progression than like an isolated peak. Whether workshops of comparable quality once existed and have simply left no trace is a matter of speculation, and the answer would change how historians describe the technological ability of the period."
+    },
+    {
+     "label": "G",
+     "text": "Three of the main fragments are now on public display in Athens. The complete device was roughly the size of a mantel clock and was once housed in a wooden case. More than a century after its recovery, each advance in understanding has depended on technologies that did not exist when it was found, and a large part of the mechanism is still missing."
+    }
+   ],
+   "question_groups": [
+    {
+     "id": "g1",
+     "type": "tfng",
+     "range": [
+      1,
+      5
+     ],
+     "instruction": "Do the following statements agree with the information given in Reading Passage 1?\nIn boxes 1-5 on your answer sheet, write\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this",
+     "items": [
+      {
+       "n": 1,
+       "text": "The bronze lump was recognised as a machine as soon as it was lifted from the sea."
+      },
+      {
+       "n": 2,
+       "text": "Albert Rehm identified the device as a tool for astronomical calculation."
+      },
+      {
+       "n": 3,
+       "text": "Derek de Solla Price took the X-ray images on which his 1974 study was based."
+      },
+      {
+       "n": 4,
+       "text": "The 2005 imaging was carried out by an international team of researchers."
+      },
+      {
+       "n": 5,
+       "text": "The UCL team claimed that their model was consistent with every piece of physical evidence."
+      }
+     ],
+     "key": {
+      "1": {
+       "answer": "FALSE",
+       "paragraph": "A",
+       "quote": "Only when the lump split open, after it had reached the National Archaeological Museum in Athens, did anyone notice the toothed wheels inside",
+       "explanation": "The gears were noticed only after the lump had split open in the museum, so the claim that it was recognised at once contradicts the passage."
+      },
+      "2": {
+       "answer": "TRUE",
+       "paragraph": "B",
+       "quote": "concluded around 1905 that it was an astronomical calculator",
+       "explanation": "Rehm concluded that it was an astronomical calculator, which restates the claim that he identified it as a tool for astronomical calculation."
+      },
+      "3": {
+       "answer": "FALSE",
+       "paragraph": "B",
+       "quote": "taken by the Greek radiologist Charalambos Karakalos",
+       "explanation": "The X-ray images were taken by a Greek radiologist, not by Price, so the statement is contradicted."
+      },
+      "4": {
+       "answer": "NOT GIVEN",
+       "quote": null,
+       "nearest": "A further advance came in 2005, when researchers combined three-dimensional X-ray imaging with detailed surface photography",
+       "explanation": "The passage reports who did the 2005 imaging only as researchers and never says anything about their nationality or whether the team was international."
+      },
+      "5": {
+       "answer": "TRUE",
+       "paragraph": "D",
+       "quote": "the first model to match all of the physical evidence",
+       "explanation": "Matching all of the physical evidence means consistency with every piece of it, which is what the statement says the team claimed."
+      }
+     }
+    },
+    {
+     "id": "g2",
+     "type": "completion",
+     "format": "notes",
+     "range": [
+      6,
+      9
+     ],
+     "title": "Stages in understanding the mechanism",
+     "instruction": "Complete the notes below.\nChoose ONE WORD AND/OR A NUMBER from the passage for each answer.\nWrite your answers in boxes 6-9 on your answer sheet.",
+     "word_limit": {
+      "n": 1,
+      "number_allowed": true
+     },
+     "lines": [
+      "Around 1905: Albert Rehm realised that it was an astronomical {{6}}",
+      "1974: Price used X-ray images to describe {{7}} gears in the main fragment",
+      "2005: three-dimensional imaging showed that it predicted {{8}}",
+      "2021: planetary cycles worked out using a method described by {{9}}"
+     ],
+     "key": {
+      "6": {
+       "answer": "calculator",
+       "paragraph": "B",
+       "quote": "concluded around 1905 that it was an astronomical calculator",
+       "explanation": "Rehm's conclusion was that the device was an astronomical calculator, which completes the first note."
+      },
+      "7": {
+       "answer": "27",
+       "paragraph": "B",
+       "quote": "describing 27 gears in the main fragment",
+       "explanation": "Price's study described 27 gears in the main fragment, so the number 27 fills the gap."
+      },
+      "8": {
+       "answer": "eclipses",
+       "paragraph": "C",
+       "quote": "the mechanism predicted eclipses",
+       "explanation": "The 2005 imaging showed that the mechanism predicted eclipses, which completes the third note."
+      },
+      "9": {
+       "answer": "Parmenides",
+       "paragraph": "D",
+       "quote": "a mathematical method described by the philosopher Parmenides",
+       "explanation": "The UCL team used a method described by Parmenides, so his name completes the final note."
+      }
+     }
+    },
+    {
+     "id": "g3",
+     "type": "matching",
+     "subtype": "info",
+     "range": [
+      10,
+      13
+     ],
+     "reuse": true,
+     "instruction": "Reading Passage 1 has seven paragraphs, A-G.\nWhich paragraph contains the following information?\nWrite the correct letter, A-G, in boxes 10-13 on your answer sheet.\nYou may use any letter more than once.",
+     "options": [
+      {
+       "l": "A",
+       "t": "Paragraph A"
+      },
+      {
+       "l": "B",
+       "t": "Paragraph B"
+      },
+      {
+       "l": "C",
+       "t": "Paragraph C"
+      },
+      {
+       "l": "D",
+       "t": "Paragraph D"
+      },
+      {
+       "l": "E",
+       "t": "Paragraph E"
+      },
+      {
+       "l": "F",
+       "t": "Paragraph F"
+      },
+      {
+       "l": "G",
+       "t": "Paragraph G"
+      }
+     ],
+     "items": [
+      {
+       "n": 10,
+       "text": "a doubt about whether the proposed design could actually be produced"
+      },
+      {
+       "n": 11,
+       "text": "a description of the size and housing of the complete device"
+      },
+      {
+       "n": 12,
+       "text": "a question about what the device was used for"
+      },
+      {
+       "n": 13,
+       "text": "an explanation of a type of gearing that allowed more complex calculation"
+      }
+     ],
+     "key": {
+      "10": {
+       "answer": "E",
+       "paragraph": "E",
+       "quote": "his confidence in ancient workshops weakens at the concentric tubes",
+       "explanation": "Paragraph E records an engineer's doubt that Greek workshops could have built the central tubes of the planetary display."
+      },
+      "11": {
+       "answer": "G",
+       "paragraph": "G",
+       "quote": "roughly the size of a mantel clock and was once housed in a wooden case",
+       "explanation": "Only paragraph G gives the size and the wooden case of the complete device, which is what the item describes."
+      },
+      "12": {
+       "answer": "F",
+       "paragraph": "F",
+       "quote": "Was the device a teaching instrument, a luxury for a wealthy patron, or something else entirely?",
+       "explanation": "Paragraph F raises the open question of whether the device was for teaching, for display or for something else."
+      },
+      "13": {
+       "answer": "B",
+       "paragraph": "B",
+       "quote": "Such an arrangement allows rates of motion to be added and subtracted as well as multiplied",
+       "explanation": "Paragraph B explains that epicyclic gearing lets rates of motion be added and subtracted, which allows more complex calculation."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
